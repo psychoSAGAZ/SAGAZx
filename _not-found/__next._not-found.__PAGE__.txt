@@ -1,0 +1,25 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+a:I[484,[],"OutletBoundary"]
+b:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[484,[],"$e"]
+10:"MetadataBoundary"
+11:I[484,[],"$10"]
+12:I[6869,[],"IconMark"]
+:HL["/SAGAZx/_next/static/css/b2d88581cd3d5631.css","style"]
+5:X
+8:X
+8:C
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"children":[["$","h1",null,{"className":"mb-8 text-2xl font-semibold tracking-tighter","children":"404 - Page Not Found"}],["$","p",null,{"className":"mb-4","children":"The page you are looking for does not exist."}]]}],null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$5"}}]]
+6:[["children",{"s":"_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@7","v":"$8","s":"$5"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/SAGAZx/_next/static/css/b2d88581cd3d5631.css","precedence":"next"}]],["$","html",null,{"lang":"pt-BR","className":"text-black bg-white dark:text-white dark:bg-black __variable_8389c6 __variable_57bb22","children":["$","body",null,{"className":"antialiased","children":["$","main",null,{"className":"flex-auto min-w-0 flex flex-col","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","section",null,{"children":[["$","h1",null,{"className":"mb-8 text-2xl font-semibold tracking-tighter","children":"404 - Page Not Found"}],["$","p",null,{"className":"mb-4","children":"The page you are looking for does not exist."}]]}],[]]}]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SAGAZx"}],["$","meta","1",{"name":"description","content":"Os melhores scripts para Brookhaven e outros jogos."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","meta","3",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","4",{"property":"og:title","content":"SAGAZx"}],["$","meta","5",{"property":"og:description","content":"Os melhores scripts para Brookhaven e outros jogos."}],["$","meta","6",{"property":"og:url","content":"https://psychosagaz.github.io/SAGAZx/"}],["$","meta","7",{"property":"og:site_name","content":"SAGAZx"}],["$","meta","8",{"property":"og:locale","content":"pt_BR"}],["$","meta","9",{"property":"og:image","content":"https://psychosagaz.github.io/SAGAZx/SAGAZx/icon.png"}],["$","meta","10",{"property":"og:image:width","content":"800"}],["$","meta","11",{"property":"og:image:height","content":"600"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"SAGAZx"}],["$","meta","15",{"name":"twitter:description","content":"Os melhores scripts para Brookhaven e outros jogos."}],["$","meta","16",{"name":"twitter:image","content":"https://psychosagaz.github.io/SAGAZx/SAGAZx/icon.png"}],["$","meta","17",{"name":"twitter:image:width","content":"800"}],["$","meta","18",{"name":"twitter:image:height","content":"600"}],["$","link","19",{"rel":"shortcut icon","href":"/SAGAZx/icon.png"}],["$","link","20",{"rel":"icon","href":"/SAGAZx/icon.png"}],["$","link","21",{"rel":"apple-touch-icon","href":"/SAGAZx/icon.png"}],["$","$L12","22",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@13","v":null,"s":"$5"}},"u":"$@14","b":"EuzyzY0rsqt-cg5Z9x9Ow"}
+c:null
+5:300
+14:true
+5:C
+7:"$undefined"
+4:"$undefined"
+13:"$undefined"
+d:"$undefined"

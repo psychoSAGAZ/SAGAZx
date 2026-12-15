@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://psychosagaz.github.io/SAGAZx/sitemap.xml
